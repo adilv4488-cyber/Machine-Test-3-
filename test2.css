@@ -1,0 +1,37 @@
+.fname{
+    background-color: gray;
+}
+.sname{
+    font-size: large;
+    font-weight: bold;
+}
+.hero-section {
+     background-color: wheat;
+    height: 60vh;
+}
+/* Service Box Styles */
+.service-box {
+    background-color: white;
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+    border: 1px solid #dee2e6;
+}
+
+/* Hover Effect for Service Boxes */
+.service-box:hover {
+    background-color: #e9ecef; /* Light gray background on hover */
+    transform: translateY(-5px); /* Lift the box slightly */
+    box-shadow: 0 10px 20px rgba(0,0,0,.12) !important; /* Stronger shadow on hover */
+}
+
+/* Specific background colors for visual distinction (optional) */
+.service-box[data-service="web"] {
+    border-top: 5px solid #01050a; /* Blue border */
+}
+
+.service-box[data-service="app"] {
+    border-top: 5px solid #030a05; /* Green border */
+}
+
+.service-box[data-service="cloud"] {
+    border-top: 5px solid #0a0904; /* Yellow border */
+}
